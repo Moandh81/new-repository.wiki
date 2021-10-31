@@ -1,1 +1,1 @@
-# This is my sidebar
+[This is a sidebar](http://google.com)
